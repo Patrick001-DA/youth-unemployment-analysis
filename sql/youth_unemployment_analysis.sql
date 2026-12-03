@@ -1,17 +1,10 @@
--- ============================================================
+
 -- GLOBAL YOUTH UNEMPLOYMENT ANALYSIS (2010-2014)
--- SQL analysis: Questions 1-7
 -- Database: youth_unemployment
 -- Table: youth_rates
 --
 -- Columns: country_name, country_code, year,
 --          youth_unemployment_rate
---
--- Note: The source extract contains countries/economies and
--- regional aggregates. These queries include all rows, following
--- the project guide's starter approach. Review aggregate handling
--- before describing rankings as country-only results.
--- ============================================================
 
 USE youth_unemployment;
 
@@ -119,5 +112,3 @@ GROUP BY country_name, country_code
 ORDER BY highest_rate DESC;
 
 
--- End of Questions 1-7.
--- Questions 8 onward are intentionally not included.
